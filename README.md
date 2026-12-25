@@ -27,7 +27,7 @@ I work end to end: the interface people use, the data behind it, the payments th
 
 - **Currently:** building ContentForge, an AI content SaaS with bring-your-own-key support across nine providers
 - **Studio work:** stores, booking systems, admin dashboards, and n8n automations for real clients
-- **Teaching:** CODAK Academy on YouTube, production web development in Arabic
+- **Teaching:** production web development in Arabic on YouTube (@Youssef-Ramy-dev)
 - **How I work:** nothing counts as finished until it's deployed and verified on the live URL
 
 ---
@@ -78,7 +78,7 @@ n8n workflows, publishing pipelines, and AI integrations that replace manual wor
 | **Catchy Zone** | Marketing site with motion and a conversion-focused layout | [catchy-zone.vercel.app](https://catchy-zone.vercel.app/) |
 | **Point Cold** | Corporate site for an industrial refrigeration company | [point-cold.vercel.app](https://point-cold.vercel.app/) |
 | **Chance Travel** | Luxury travel and conferences site, bilingual AR/EN | [live site](https://youssef-ramy-codak.github.io/Chance-Travel-Conferences-Luxury-Travel-Website/) |
-| **CODAK Academy** | Arabic programming education, from JS fundamentals to full SaaS builds | [YouTube](https://www.youtube.com/@CODAK-ACADEMY) |
+| **YouTube channel** | Arabic programming education, from JS fundamentals to full SaaS builds | [@Youssef-Ramy-dev](https://www.youtube.com/@Youssef-Ramy-dev) |
 
 ---
 
@@ -102,8 +102,7 @@ n8n workflows, publishing pipelines, and AI integrations that replace manual wor
 
 <a href="https://youssef-ramy.codak.agency"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/youssef-ramy-86a8ba3a9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.youtube.com/@CODAK-ACADEMY"><img src="https://img.shields.io/badge/CODAK%20Academy-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="CODAK Academy" /></a>
-<a href="https://www.youtube.com/@Youssef-Ramy-dev"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.youtube.com/@Youssef-Ramy-dev"><img src="https://img.shields.io/badge/YouTube-Youssef%20Ramy-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube — Youssef Ramy" /></a>
 <a href="https://www.instagram.com/yousseramy68/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://www.facebook.com/profile.php?id=61575376059594"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <a href="https://wa.me/201101564737"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
