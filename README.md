@@ -73,7 +73,7 @@ n8n workflows, publishing pipelines, and AI integrations that replace manual wor
 
 | Project | What it is | Live |
 | --- | --- | --- |
-| **ContentForge** | AI content SaaS: scripts and social posts, nine AI providers, Paymob billing | [contentforge-weld.vercel.app](https://contentforge.codak.agency) |
+| **ContentForge** | AI content SaaS: scripts and social posts, nine AI providers, Paymob billing | [contentforge.codak.agency](https://contentforge.codak.agency) |
 | **Nihal Store** | Bags and accessories store, Arabic-first, catalogue to checkout | [nihal-store.vercel.app](https://nihal-store.vercel.app) |
 | **Catchy Zone** | Marketing site with motion and a conversion-focused layout | [catchy-zone.vercel.app](https://catchy-zone.vercel.app/) |
 | **Point Cold** | Corporate site for an industrial refrigeration company | [point-cold.vercel.app](https://point-cold.vercel.app/) |
