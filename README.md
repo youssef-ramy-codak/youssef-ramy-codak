@@ -86,12 +86,11 @@ n8n workflows, publishing pipelines, and AI integrations that replace manual wor
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=youssef-ramy-codak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=youssef-ramy-codak&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssef-ramy-codak&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 
 <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=youssef-ramy-codak&theme=tokyonight&hide_border=true" alt="Streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=youssef-ramy-codak&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 
 </div>
 
